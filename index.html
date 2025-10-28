@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mejoras Pagina web-Chat-Gpt</title>
+</head>
+<style> @import url('https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&display=swap');
+
+body {
+  font-family: "DM Serif Text", serif;
+  background: linear-gradient(135deg, #ca37ff, #ff29db);
+  margin: 0;
+  color: rgb(255, 255, 255);
+}
+
+header {
+  text-align: center;
+  padding: 2rem 0;
+  background: rgb(255, 42, 195);
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+  position: sticky;
+  top: 0;
+  margin: auto;
+}
+
+.strong{
+    color: #6a11cb;
+}
+
+.intro {
+  text-align: center;
+  max-width: 800px;
+  margin: 2rem auto;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 1.5rem;
+  border-radius: 15px;
+}
+
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem;
+}
+
+.genero {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+  animation: fadeIn 1s ease;
+}
+
+.genero:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.4);
+}
+
+.genero img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  filter: brightness(0.8);
+}
+
+.genero h3 {
+  margin: 0.8rem;
+  color: #ffe5ff;
+  font-size: 1.3rem;
+}
+
+.genero p {
+  margin: 0 0.8rem 1rem;
+  font-size: 0.95rem;
+  color: #ddd;
+}
+
+footer {
+  background: rgba(0, 0, 0, 0.3);
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+  margin-top: 2rem;
+}
+
+a{
+  text-decoration: none;
+  color:white;
+  font-family: "DM Serif Text", serif;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+</style> 
+</head> 
+<body> 
+    <header>VIBRA MUSICAL</header> 
+    <section class="intro"> <p> Bienvenido a VIBRA MUSICAL, un espacio donde cada ritmo tiene su historia. Explora los géneros que hacen vibrar al mundo y descubre cómo la música une culturas, emociones y generaciones. </p> 
+    
+    </section> <section class="galeria"> 
+        <div class="genero"> <img src="Img/pop.webp" alt="Pop"> 
+            <h3>Pop</h3> <p>El pop es un género musical que se caracteriza por ser popular, pegajoso y accesible para un público amplio. Su nombre viene de la palabra inglesa "popular", y su objetivo principal es entretener, conectar fácilmente con la gente y llegar a las masas.</p> 
+            <a href="https://open.spotify.com/playlist/6RwOIIYRnAt5rf8HwIQ2LL?si=d6cb4194ee314ac6">Playlist aqui</a>
+          </div>
+          
+
+        <div class="genero"> <img src="Img/rock.webp" alt="Rock">
+  <h3>Rock</h3>
+  <p>El rock es un género musical que se caracteriza por su energía, fuerza y uso destacado de guitarras eléctricas, además de un ritmo marcado y letras que muchas veces expresan rebeldía, libertad o emociones intensas.</p>
+  <a href="https://open.spotify.com/playlist/4d7g5e0CIhDZJZXaLkBEHM?si=4365513e847747af">Playlist aqui</a>
+</div>
+
+<div class="genero">
+  <img src="Img/jazz.webp" alt="Jazz">
+  <h3>Jazz</h3>
+  <p>El jazz es un género musical originado en Estados Unidos, que se caracteriza por su improvisación, ritmos complejos y gran expresividad. Un viaje sonoro para el alma. </p>
+  <a href="https://open.spotify.com/playlist/37i9dQZF1DXbITWG1ZJKYt?si=ee74b19ce87c463f">Playlist aqui</a>
+</div>
+
+<div class="genero">
+  <img src="Img/Hip-Hop.jpg" alt="Hip-Hop">
+  <h3>Hip-Hop</h3>
+  <p>El hip-hop es un movimiento cultural y musical que nació en los barrios afroamericanos y latinos de Nueva York en los años 70. No es solo un estilo de música: también incluye una forma de expresión artística, social y urbana. Más que un ritmo, una voz que expresa identidad, cultura y resistencia urbana.</p>
+   <a href="https://open.spotify.com/playlist/37i9dQZF1DX186v583rmzp?si=00f71c5df6b94ab1">Playlist aqui</a>
+</div>
+
+<div class="genero">
+  <img src="Img/classical-music.webp" alt="Clásica">
+  <h3>Clásica</h3>
+  <p>La música clásica es un tipo de música que se basa en composiciones muy elaboradas, con estructuras formales y una gran riqueza instrumental.
+A diferencia de los géneros populares, la música clásica busca transmitir emociones profundas y complejas a través de la interpretación y la técnica musical.</p>
+ <a href="https://open.spotify.com/playlist/4BMUr1yWc86HnuX8UKss78?si=592d69a02d8040ff">Playlist aqui</a>
+</div>
+
+<div class="genero">
+  <img src="Img/kpop.webp" alt="K-Pop">
+  <h3>K-Pop</h3>
+  <p>El K-pop (abreviatura de Korean pop o pop coreano) es un género musical originado en Corea del Sur que combina pop, hip-hop, R&B, electrónica y dance, junto con una estética visual muy cuidada y coreografías impresionantes.</p>
+  <a href="https://open.spotify.com/playlist/3Ir5YWemOTGRRfXgROrsDV?si=005047b603fb4ba1">Playlist aqui</a>
+</div>
+
+<body>
+    
+</body>
+</html>
